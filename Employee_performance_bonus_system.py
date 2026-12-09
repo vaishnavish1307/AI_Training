@@ -1,0 +1,1 @@
+Rating=int(input)
